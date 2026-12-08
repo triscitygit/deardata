@@ -16,7 +16,7 @@
 | 14 | Oct-31 | 18:52 | Ferrari      | F8 Spider         | Notting Hill Gate     | Black      | Convertible    | 200-300K |
 | 15 | Nov-11 | 10:08 | Porsche      | 922 Carrera       | Victoria and Albert M | Blue       | Coupe          | 100K     |
 | 16 | Nov-11 | 12:25 | Porsche      | Taycan            | South Kensington      | White      | Electric Saloon| 60K      |
-| 17 | Nov-11 | 12:44 | Maserati     | GT Sport          | South Kensington      | White      | Coupe          | 40K      |---
+| 17 | Nov-11 | 12:44 | Maserati     | GT Sport          | South Kensington      | White      | Coupe          | 40K      |--
 | 17 | Nov-14 | 12:25 | Aston Martin | ******            | Islington             | Black      | Coupe          | ***      |---
 | 18 | Nov-15 | 10:36 | Ford         | Mustang GT        | Tenpin Acton          | Blue/White | Coupe          | 60K      |
 | 19 | Nov-15 | 16:37 | McLaren      | 12C               | New Bond St           | Orange     | Coupe          | 85K      |
